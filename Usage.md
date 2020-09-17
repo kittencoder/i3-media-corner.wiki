@@ -1,6 +1,6 @@
 `Usage:`
 `drag_window [current] [tl|tr|br|bl] [w number] [h number] [id number] [wfac number] [margin number] [marginh number] [targetclass word] [checkSystem]`
-               `\`-~-> drags the selected window to the current workspace until script is terminated (front-mini-media-player)`
+               ` -~-> drags the selected window to the current workspace until script is terminated (front-mini-media-player)`
 
            `current : defaults to false, automatically selects the currently focused window (useful when used with a hotkey)`
 
@@ -17,7 +17,7 @@
    `[margin number] : defaults to 50, how far away from the screen-border`
 
   `[marginh number] : defaults to $margin, how far away from the screen-border horizontally`
-                   `\`-> when not specified same as $margin, when specified $margin is for vertical margin`
+                   ` -> when not specified same as $margin, when specified $margin is for vertical margin`
 
 `[targetclass word] : defaults to floating, the window-class to be set as floating-active (useful for making it transparent, etc.)`
 
